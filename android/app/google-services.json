@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "375962957660",
+    "project_id": "bdcrudconstruccion",
+    "storage_bucket": "bdcrudconstruccion.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375962957660:android:b301e1f037d7780c4df399",
+        "android_client_info": {
+          "package_name": "com.example.crudconstruccion"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPkTlCXzKouxwusbuVVlZFRCk4PrifXAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:375962957660:android:071e17271843bc064df399",
+        "android_client_info": {
+          "package_name": "com.example.proyecto_final"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPkTlCXzKouxwusbuVVlZFRCk4PrifXAk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
